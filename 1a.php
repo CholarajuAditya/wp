@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Server Info</title>
+</head>
+<body>
+    <?php
+        foreach($_SERVER as $key => $value){
+            echo "key: $key" . ", value: $value <br>";
+        }
+    ?>
+</body>
+</html>
